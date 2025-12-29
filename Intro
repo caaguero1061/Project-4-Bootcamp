@@ -1,0 +1,20 @@
+Introduction
+
+The purpose of this final project is to demonstrate the full range of skills acquired throughout the bootcamp by designing and implementing a real-world web application using 3-Tier Architecture. Many of the components developed in this project—such as user authentication, database modeling, and API design—are core patterns commonly used in professional web applications and can be reused in future projects.
+
+This project, BootcampBuddy, is a developer-focused question-and-answer forum that allows users to register, log in, ask questions, and submit answers within structured programming topics. The application is designed to reflect how modern web systems are built and maintained in industry environments.
+
+The system follows the principles of 3-Tier Architecture:
+
+Data Layer
+The data layer is implemented using MongoDB Atlas, a cloud-based NoSQL database. Data is organized using Mongoose schemas for users, topics, questions, and answers, ensuring structure, validation, and scalability.
+
+Application Layer
+The application layer is built with Node.js and Express, exposing a RESTful JSON API. This layer handles business logic such as authentication, authorization, question management, and data validation. Secure user authentication is implemented using JWT (JSON Web Tokens) and encrypted passwords.
+
+Presentation Layer
+The presentation layer is designed to be a Single Page Application (SPA) using standard web technologies (HTML, CSS, JavaScript), with the option to integrate modern frameworks such as React. This layer communicates with the backend exclusively through JSON-based HTTP requests.
+
+While the project follows the provided architectural guidelines, full creative freedom was exercised in choosing the application theme, technologies, and implementation details. The result is a focused, realistic system modeled after professional developer platforms.
+
+Special care was taken to ensure the implementation is robust, secure, and maintainable—approaching the project with the same discipline expected in real-world software engineering. Each component was built and tested carefully, recognizing that even small mistakes can lead to critical system failures. This mindset reflects professional development standards and reinforces best practices essential for a successful software engineering career.
